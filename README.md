@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am Zeyu Huang, a master student at University of Wisconsin-Madison majoring in Statistics and Data Science. I am passionate about statistical theory and its application in Quantitative finance.
 <!--
 **zeyuhuang04/zeyuhuang04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
